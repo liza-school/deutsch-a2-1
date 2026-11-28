@@ -1,0 +1,161 @@
+/* Німецька A2.1 (Beste Freunde) — тренажер лексики й дієслів. Оформлення. */
+/* Токени й шапка — спільні з рештою курсів Лізи (liza-school). Акцент — німецький. */
+
+:root {
+  --bg: #f5f7fb;
+  --bg-soft: #ffffff;
+  --text: #1c2430;
+  --text-dim: #5b6678;
+  --border: #dde2ec;
+  --accent: #b8323a;           /* німецький червоний-акцент */
+  --accent-soft: #fbe7e8;
+  --green: #1e9e63;
+  --green-soft: #e3f7ec;
+  --red: #d64545;
+  --red-soft: #fdeaea;
+  --der: #2f6df6;              /* der — синій */
+  --der-soft: #e8efff;
+  --die: #d6457a;             /* die — рожевий */
+  --die-soft: #fde8f0;
+  --das: #1e9e63;             /* das — зелений */
+  --das-soft: #e3f7ec;
+  --potter: #8e2f4f;
+  --potter-soft: #fdeaf0;
+  --onepiece: #e8640f;
+  --onepiece-soft: #fff0e2;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgba(20, 35, 30, .06), 0 6px 20px rgba(20, 35, 30, .06);
+  --sans: "Segoe UI", Inter, system-ui, -apple-system, Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181f;
+    --bg-soft: #1b2028;
+    --text: #e8eeea;
+    --text-dim: #a2aeb0;
+    --border: #2b3340;
+    --accent: #ef7a80;
+    --accent-soft: #331a1c;
+    --green: #4bd18b;
+    --green-soft: #16301f;
+    --red: #ff7a7a;
+    --red-soft: #331a1c;
+    --der: #6f9bff;
+    --der-soft: #1c2740;
+    --die: #f29ac0;
+    --die-soft: #2e1420;
+    --das: #4bd18b;
+    --das-soft: #16301f;
+    --potter: #f09ab8;
+    --potter-soft: #2e1420;
+    --onepiece: #ff9e4d;
+    --onepiece-soft: #2e1c0d;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .35);
+  }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--sans); }
+a { color: var(--accent); }
+
+/* ---- шапка (як у сиблінгів) ---- */
+.topbar {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 18px; background: var(--bg-soft); border-bottom: 1px solid var(--border);
+}
+.brand { font-weight: 700; text-decoration: none; color: var(--text); font-size: 18px; }
+.brand span { color: var(--text-dim); font-weight: 600; }
+.brand .flag { font-size: 22px; }
+.spacer { flex: 1; }
+.bar-label { color: var(--text-dim); font-size: 14px; }
+.subjects-link {
+  font-size: 14px; font-weight: 600; color: var(--accent); text-decoration: none;
+  white-space: nowrap; border: 1px solid var(--border); border-radius: 10px; padding: 5px 12px;
+}
+.subjects-link:hover { background: var(--accent-soft); border-color: var(--accent); }
+.subjects-link .short { display: none; }
+@media (max-width: 620px) {
+  .topbar { flex-wrap: wrap; row-gap: 6px; }
+  .topbar .brand { flex-basis: 100%; }
+  .topbar .spacer { display: none; }
+  .subjects-link { margin-left: auto; }
+  .subjects-link .full { display: none; }
+  .subjects-link .short { display: inline; }
+}
+
+main { max-width: 860px; margin: 0 auto; padding: 26px 16px 90px; }
+h1 { font-size: 30px; margin: 0 0 4px; line-height: 1.15; }
+.lead { color: var(--text-dim); margin: 0 0 24px; }
+
+/* ---- список лекцій (домашня) ---- */
+.lektion-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.lektion-card {
+  display: block; text-decoration: none; color: inherit; background: var(--bg-soft);
+  border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 18px 16px; box-shadow: var(--shadow);
+}
+.lektion-card:hover { border-color: var(--accent); }
+.lektion-card .num { font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: .04em; }
+.lektion-card .ttl { font-size: 18px; font-weight: 700; margin: 2px 0 8px; }
+.lektion-card .meta { font-size: 13px; color: var(--text-dim); }
+.lektion-card .bar { height: 6px; border-radius: 4px; background: var(--border); margin-top: 10px; overflow: hidden; }
+.lektion-card .bar > i { display: block; height: 100%; background: var(--green); width: 0; }
+
+/* ---- картка слова ---- */
+.card {
+  background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 14px 16px; margin: 0 0 12px; box-shadow: var(--shadow);
+}
+.card .de { font-size: 21px; font-weight: 700; }
+.card .de .art { font-weight: 700; }
+.art-der { color: var(--der); } .art-die { color: var(--die); } .art-das { color: var(--das); }
+.card .ua { color: var(--text-dim); margin-top: 2px; }
+.card .pl { font-size: 14px; color: var(--text-dim); font-weight: 600; }
+.card .ex { margin-top: 10px; padding: 9px 12px; border-radius: 10px; font-size: 15.5px; }
+.card .ex.op { background: var(--onepiece-soft); border-left: 3px solid var(--onepiece); }
+.card .ex.hp { background: var(--potter-soft); border-left: 3px solid var(--potter); }
+.card .ex .uae { display: block; color: var(--text-dim); font-size: 14px; margin-top: 2px; }
+.speak { cursor: pointer; border: 0; background: transparent; font-size: 18px; float: right; opacity: .65; }
+.speak:hover { opacity: 1; }
+
+/* ---- місток лекції (bridge) ---- */
+.bridge { border-radius: var(--radius); padding: 16px 18px; margin: 0 0 20px; }
+.bridge.op { background: var(--onepiece-soft); border: 1px solid var(--onepiece); }
+.bridge.hp { background: var(--potter-soft); border: 1px solid var(--potter); }
+.bridge h3 { margin: 0 0 6px; font-size: 16px; }
+.bridge .uae { color: var(--text-dim); font-size: 15px; }
+
+/* ---- таблиця дієслова ---- */
+.verb { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 14px 16px; margin: 0 0 12px; box-shadow: var(--shadow); }
+.verb .inf { font-size: 20px; font-weight: 700; }
+.verb .ua { color: var(--text-dim); }
+.verb table { border-collapse: collapse; margin: 8px 0 0; font-size: 15.5px; }
+.verb td { padding: 2px 14px 2px 0; }
+.verb td.k { color: var(--text-dim); }
+.verb td.v { font-weight: 600; }
+
+/* ---- квіз ---- */
+.quiz { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 18px; box-shadow: var(--shadow); }
+.quiz .q { font-size: 22px; font-weight: 700; margin: 4px 0 14px; }
+.quiz input[type=text] { width: 100%; font-size: 18px; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+.quiz .opts { display: grid; gap: 8px; }
+.btn { font: inherit; cursor: pointer; border: 1px solid var(--border); background: var(--bg);
+  color: var(--text); border-radius: 10px; padding: 11px 14px; text-align: left; }
+.btn:hover { border-color: var(--accent); }
+.btn.ok { background: var(--green-soft); border-color: var(--green); }
+.btn.no { background: var(--red-soft); border-color: var(--red); }
+.row { display: flex; gap: 10px; align-items: center; margin-top: 14px; flex-wrap: wrap; }
+.primary { background: var(--accent); color: #fff; border: 0; border-radius: 10px; padding: 11px 18px;
+  font: inherit; font-weight: 700; cursor: pointer; }
+.pill { font-size: 13px; color: var(--text-dim); }
+.tabs { display: flex; gap: 8px; margin: 0 0 18px; flex-wrap: wrap; }
+.tab { border: 1px solid var(--border); background: var(--bg-soft); border-radius: 999px; padding: 7px 15px;
+  cursor: pointer; font: inherit; font-size: 14px; font-weight: 600; color: var(--text-dim); }
+.tab.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.back { display: inline-block; margin: 0 0 14px; text-decoration: none; font-weight: 600; }
+.fb { font-weight: 700; margin-top: 10px; }
+.fb.ok { color: var(--green); } .fb.no { color: var(--red); }

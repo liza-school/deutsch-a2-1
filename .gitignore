@@ -1,0 +1,12 @@
+# Підручники й глосарій цілком — чужий текст, у репозиторії їм не місце.
+# Лежать локально в C:\Users\Valerii\Dropbox\Deutch\Beste_Feunde\A2.1\.
+*.pdf
+
+# Сміття ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Локальні білд-залежності
+.venv/
+__pycache__/

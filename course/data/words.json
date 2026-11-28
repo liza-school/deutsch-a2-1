@@ -1,0 +1,5648 @@
+[
+ {
+  "lektion": null,
+  "aufgabe": "Einstieg",
+  "de": "Fotoporträt, -s, das",
+  "ua": "фотопортрет",
+  "type": "noun",
+  "noun": {
+   "word": "Fotoporträt",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": null,
+  "aufgabe": "Einstieg",
+  "de": "Brücke, -n, die",
+  "ua": "міст",
+  "type": "noun",
+  "noun": {
+   "word": "Brücke",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": null,
+  "aufgabe": "Einstieg",
+  "de": "Dom, -e, der",
+  "ua": "кафедральний собор",
+  "type": "noun",
+  "noun": {
+   "word": "Dom",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": null,
+  "aufgabe": "Einstieg",
+  "de": "Stadtfest, -e, das",
+  "ua": "міське свято",
+  "type": "noun",
+  "noun": {
+   "word": "Stadtfest",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": null,
+  "aufgabe": "Einstieg",
+  "de": "Karneval (Sg.), der",
+  "ua": "карнавал",
+  "type": "noun",
+  "noun": {
+   "word": "Karneval",
+   "plural": "Sg.",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": null,
+  "aufgabe": "Einstieg",
+  "de": "träumen",
+  "ua": "мріяти"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "1",
+  "de": "fehlen (+Dativ)",
+  "ua": "не вистачати (чогось)"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2a",
+  "de": "denn (Modalpartikel)",
+  "ua": "оскільки, тому що"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2a",
+  "de": "Kooche (Kölner",
+  "ua": "пиріг, тістечко,"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2a",
+  "de": "der",
+  "ua": "Кельн)"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2a",
+  "de": "auspacken",
+  "ua": "розпаковувати"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2a",
+  "de": "euer/eure",
+  "ua": "ваш/ваша"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2a",
+  "de": "komisch",
+  "ua": "дивний, смішний"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2b",
+  "de": "eigentlich",
+  "ua": "насправді, власне"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2b",
+  "de": "ach ja",
+  "ua": "ну звісно"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2b",
+  "de": "irgendwie",
+  "ua": "якось, якісь"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2b",
+  "de": "anders",
+  "ua": "інший, по-іншому"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2b",
+  "de": "unser/e",
+  "ua": "наш(а), свій(своя)"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2b",
+  "de": "jung",
+  "ua": "молодий"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2b",
+  "de": "nervös",
+  "ua": "нервовий"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2b",
+  "de": "streng",
+  "ua": "строгий, суворий"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2b",
+  "de": "stressig",
+  "ua": "напружений"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "2b",
+  "de": "fertig",
+  "ua": "готовий"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "3a",
+  "de": "modern",
+  "ua": "сучасний"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "3a",
+  "de": "Computerkurs, -e, der",
+  "ua": "комп'ютерний курс",
+  "type": "noun",
+  "noun": {
+   "word": "Computerkurs",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "4b",
+  "de": "Grüß Gott",
+  "ua": "Добрий день! (вітання в південній Німеччині)"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "4b",
+  "de": "Fleischpflanzerl, -, das",
+  "ua": "котлета, биточок (діалект на півдні Німеччини)",
+  "type": "noun",
+  "noun": {
+   "word": "Fleischpflanzerl",
+   "plural": "-",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "4b",
+  "de": "Frikadelle, -n, die",
+  "ua": "тюфтелька",
+  "type": "noun",
+  "noun": {
+   "word": "Frikadelle",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "4b",
+  "de": "Semmel, -n, die",
+  "ua": "булочка",
+  "type": "noun",
+  "noun": {
+   "word": "Semmel",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Schrank, der",
+  "ua": "шафа"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Bett, -en, das",
+  "ua": "ліжко",
+  "type": "noun",
+  "noun": {
+   "word": "Bett",
+   "plural": "-en",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Stuhl, der",
+  "ua": "стілець"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Sessel, -, der",
+  "ua": "крісло",
+  "type": "noun",
+  "noun": {
+   "word": "Sessel",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Sofa, -s, das",
+  "ua": "диван",
+  "type": "noun",
+  "noun": {
+   "word": "Sofa",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Schreibtisch, -e, der",
+  "ua": "письмовий стіл",
+  "type": "noun",
+  "noun": {
+   "word": "Schreibtisch",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Tisch, -e, der",
+  "ua": "стіл",
+  "type": "noun",
+  "noun": {
+   "word": "Tisch",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Kühlschrank, der",
+  "ua": "холодильник"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Regal, -e, das",
+  "ua": "полиця,стелаж",
+  "type": "noun",
+  "noun": {
+   "word": "Regal",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Spiegel, -, der",
+  "ua": "дзеркало",
+  "type": "noun",
+  "noun": {
+   "word": "Spiegel",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "5a",
+  "de": "Teppich, -e, der",
+  "ua": "килим",
+  "type": "noun",
+  "noun": {
+   "word": "Teppich",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "6",
+  "de": "liegen",
+  "ua": "лежати"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "6",
+  "de": "stehen",
+  "ua": "стояти"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "6",
+  "de": "hängen",
+  "ua": "висіти"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "6",
+  "de": "Wand, ..e, die",
+  "ua": "стіна",
+  "type": "noun",
+  "noun": {
+   "word": "Wand",
+   "plural": "..e",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "7",
+  "de": "Chaos (Sg.), das",
+  "ua": "хаос",
+  "type": "noun",
+  "noun": {
+   "word": "Chaos",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "7",
+  "de": "Balkon, -s / -e, der",
+  "ua": "балкон",
+  "type": "noun",
+  "noun": {
+   "word": "Balkon",
+   "plural": "-s / -e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9a",
+  "de": "tun",
+  "ua": "робити, виконувати"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9a",
+  "de": "Ordnung (Sg.), die",
+  "ua": "порядок",
+  "type": "noun",
+  "noun": {
+   "word": "Ordnung",
+   "plural": "Sg.",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "aufsetzen (Kopfhörer)",
+  "ua": "одягати (навушники)"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "Chaot, -en, der",
+  "ua": "хаос",
+  "type": "noun",
+  "noun": {
+   "word": "Chaot",
+   "plural": "-en",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "Lieblingsserie, -n, die",
+  "ua": "улюблений серіал",
+  "type": "noun",
+  "noun": {
+   "word": "Lieblingsserie",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "klappen",
+  "ua": "вдаватися, йти на лад"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "System, -e, das",
+  "ua": "система",
+  "type": "noun",
+  "noun": {
+   "word": "System",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "Schulsachen (Pl.)",
+  "ua": "шкільні речі"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "und so weiter",
+  "ua": "i так далі"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "ausprobieren",
+  "ua": "спробувати"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "funktionieren",
+  "ua": "функціонувати"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "versuchen",
+  "ua": "пробувати"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "Lieblingsmusik (Sg.), die",
+  "ua": "улюблена музика",
+  "type": "noun",
+  "noun": {
+   "word": "Lieblingsmusik",
+   "plural": "Sg.",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "nehmen",
+  "ua": "брати"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "iPod®, -s, der",
+  "ua": "айпод",
+  "type": "noun",
+  "noun": {
+   "word": "iPod®",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "Kopfhörer, -, der",
+  "ua": "навушник",
+  "type": "noun",
+  "noun": {
+   "word": "Kopfhörer",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "schlimm",
+  "ua": "поганий"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "weil",
+  "ua": "тому що"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "Tipp, -s, der",
+  "ua": "підказка",
+  "type": "noun",
+  "noun": {
+   "word": "Tipp",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "ausmachen",
+  "ua": "Вимикати"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9b",
+  "de": "(Computer)",
+  "ua": "(комп‘ютер)"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9c",
+  "de": "abends",
+  "ua": "ввечері, вечорами"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9c",
+  "de": "Fernsehen (Sg.), das",
+  "ua": "телебачення",
+  "type": "noun",
+  "noun": {
+   "word": "Fernsehen",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9c",
+  "de": "anmachen (Computer)",
+  "ua": "вмикати (комп‘ютер)"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9c",
+  "de": "anziehen",
+  "ua": "одягати"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "9c",
+  "de": "langsam",
+  "ua": "повільно"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1a",
+  "de": "Brief, -e, der",
+  "ua": "лист",
+  "type": "noun",
+  "noun": {
+   "word": "Brief",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1b",
+  "de": "fühlen (sich)",
+  "ua": "почувати себе"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1b",
+  "de": "ärgern (sich)",
+  "ua": "сердитися"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1b",
+  "de": "traurig",
+  "ua": "сумний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1b",
+  "de": "Job, -s, der",
+  "ua": "заняття, робота",
+  "type": "noun",
+  "noun": {
+   "word": "Job",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1b",
+  "de": "mitkommen",
+  "ua": "супроводжувати, їхати разомз кимось"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1b",
+  "de": "umziehen (Haus)",
+  "ua": "переїжджати"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1b",
+  "de": "weit weg",
+  "ua": "далеко"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1b",
+  "de": "fast",
+  "ua": "майже"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1c",
+  "de": "treffen (sich)",
+  "ua": "зустрічатися"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1c",
+  "de": "beide",
+  "ua": "обидва, обидві"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1c",
+  "de": "Fahrradtrial, -s, der",
+  "ua": "велосипедний крос",
+  "type": "noun",
+  "noun": {
+   "word": "Fahrradtrial",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1c",
+  "de": "hochfahren",
+  "ua": "їхати вгору"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1c",
+  "de": "hoffentlich",
+  "ua": "залишається сподіватися"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1c",
+  "de": "Treppe, -n, die",
+  "ua": "сходи",
+  "type": "noun",
+  "noun": {
+   "word": "Treppe",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "1c",
+  "de": "freuen (sich)",
+  "ua": "радіти"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "3a",
+  "de": "stark",
+  "ua": "дужий, сильний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "3a",
+  "de": "streiten",
+  "ua": "сваритися"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "5",
+  "de": "müde",
+  "ua": "втомлений"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "5",
+  "de": "schlecht",
+  "ua": "поганий"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "5",
+  "de": "verliebt",
+  "ua": "закоханий"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "6a",
+  "de": "Fahrradtraining, -s, das",
+  "ua": "велотренування",
+  "type": "noun",
+  "noun": {
+   "word": "Fahrradtraining",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "6a",
+  "de": "Musikfestival, -s, das",
+  "ua": "музичний фестиваль",
+  "type": "noun",
+  "noun": {
+   "word": "Musikfestival",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "6a",
+  "de": "Straßenfest, -e, das",
+  "ua": "вуличне свято",
+  "type": "noun",
+  "noun": {
+   "word": "Straßenfest",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "6b",
+  "de": "Fußgängerzone, -n, die",
+  "ua": "пішохідна зона",
+  "type": "noun",
+  "noun": {
+   "word": "Fußgängerzone",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "6b",
+  "de": "Komödie, -n, die",
+  "ua": "комедія",
+  "type": "noun",
+  "noun": {
+   "word": "Komödie",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "6b",
+  "de": "Probetraining, -s, das",
+  "ua": "пробне тренування",
+  "type": "noun",
+  "noun": {
+   "word": "Probetraining",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "6b",
+  "de": "Krimi-Komödie, -n,",
+  "ua": "die кримінальна комедія"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "6b",
+  "de": "Festival, -s, das",
+  "ua": "фестиваль",
+  "type": "noun",
+  "noun": {
+   "word": "Festival",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "bestimmt",
+  "ua": "безумовно"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Clown, -s, der",
+  "ua": "клоун",
+  "type": "noun",
+  "noun": {
+   "word": "Clown",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "glücklich",
+  "ua": "щасливий"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Diva, -s/Diven, die",
+  "ua": "примадонна",
+  "type": "noun",
+  "noun": {
+   "word": "Diva",
+   "plural": "-s/Diven",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "neugierig",
+  "ua": "цікавий"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Öko-Tante, -n, die",
+  "ua": "екологічно свідома жінка",
+  "type": "noun",
+  "noun": {
+   "word": "Öko-Tante",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "romantisch",
+  "ua": "романтичний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "sensibel",
+  "ua": "вразливий"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Professor, -en, der",
+  "ua": "професор",
+  "type": "noun",
+  "noun": {
+   "word": "Professor",
+   "plural": "-en",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Professorin, -nen, die",
+  "ua": "професорка",
+  "type": "noun",
+  "noun": {
+   "word": "Professorin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "fleißig",
+  "ua": "ретельний, старанний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "sitzen",
+  "ua": "сидіти"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "vorn",
+  "ua": "попереду"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "zuhören",
+  "ua": "слухати"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Laptop, -s, der",
+  "ua": "ноутбук",
+  "type": "noun",
+  "noun": {
+   "word": "Laptop",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "leben",
+  "ua": "жити, існувати"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Traumberuf, -e, der",
+  "ua": "професія мрії",
+  "type": "noun",
+  "noun": {
+   "word": "Traumberuf",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Informatiker, -, der",
+  "ua": "фахівець в галузі інформатики",
+  "type": "noun",
+  "noun": {
+   "word": "Informatiker",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "einige",
+  "ua": "кілька, деякі"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Frisur, -en, die",
+  "ua": "зачіска",
+  "type": "noun",
+  "noun": {
+   "word": "Frisur",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "elegant",
+  "ua": "елегантний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "interessieren (sich)",
+  "ua": "цікавитися чимось"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Mode, -n, die",
+  "ua": "мода",
+  "type": "noun",
+  "noun": {
+   "word": "Mode",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "TV-Show, -s, die",
+  "ua": "телешоу",
+  "type": "noun",
+  "noun": {
+   "word": "TV-Show",
+   "plural": "-s",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Model, -s, das",
+  "ua": "модель",
+  "type": "noun",
+  "noun": {
+   "word": "Model",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Topmodel, -s, das",
+  "ua": "супермодель",
+  "type": "noun",
+  "noun": {
+   "word": "Topmodel",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Brille, -n, die",
+  "ua": "окуляри",
+  "type": "noun",
+  "noun": {
+   "word": "Brille",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Sonnenbrille, -n, die",
+  "ua": "сонцезахисні окуляри",
+  "type": "noun",
+  "noun": {
+   "word": "Sonnenbrille",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "egoistisch",
+  "ua": "егоїстичний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "shoppen",
+  "ua": "похід по крамницях"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Witz, -e, der",
+  "ua": "жарт",
+  "type": "noun",
+  "noun": {
+   "word": "Witz",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "witzig",
+  "ua": "дотепний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "optimistisch",
+  "ua": "оптимістичний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Schauspieler, -, der",
+  "ua": "актор",
+  "type": "noun",
+  "noun": {
+   "word": "Schauspieler",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Schauspielerin, -nen, die",
+  "ua": "акторка",
+  "type": "noun",
+  "noun": {
+   "word": "Schauspielerin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "vorstellen (sich)",
+  "ua": "уявити собі"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Baum, der",
+  "ua": "дерево"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Wiese, -n, die",
+  "ua": "луг",
+  "type": "noun",
+  "noun": {
+   "word": "Wiese",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "vor allem",
+  "ua": "передусім"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Blume, -n, die",
+  "ua": "квітка",
+  "type": "noun",
+  "noun": {
+   "word": "Blume",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "unpünktlich",
+  "ua": "непунктуальний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "faul",
+  "ua": "ледачий"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Politiker, -, der",
+  "ua": "політик",
+  "type": "noun",
+  "noun": {
+   "word": "Politiker",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Politikerin, -nen, die",
+  "ua": "політикиня",
+  "type": "noun",
+  "noun": {
+   "word": "Politikerin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Künstler, -, der",
+  "ua": "художник",
+  "type": "noun",
+  "noun": {
+   "word": "Künstler",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "7a",
+  "de": "Künstlerin, -nen, die",
+  "ua": "художниця",
+  "type": "noun",
+  "noun": {
+   "word": "Künstlerin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "8",
+  "de": "Smartphone, -s, das",
+  "ua": "смартфон",
+  "type": "noun",
+  "noun": {
+   "word": "Smartphone",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2a",
+  "de": "Ausgang, der",
+  "ua": "вихід"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2a",
+  "de": "Eingang, der",
+  "ua": "вхід"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2a",
+  "de": "verabredet sein",
+  "ua": "домовлятися про зустріч"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2b",
+  "de": "Kasse,-n, die",
+  "ua": "каса",
+  "type": "noun",
+  "noun": {
+   "word": "Kasse",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3a",
+  "de": "Bratwurst, ..e, die",
+  "ua": "смажена ковбаска",
+  "type": "noun",
+  "noun": {
+   "word": "Bratwurst",
+   "plural": "..e",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3a",
+  "de": "Wurst, die",
+  "ua": "ковбаса"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3a",
+  "de": "Hähnchen, -, das",
+  "ua": "курка",
+  "type": "noun",
+  "noun": {
+   "word": "Hähnchen",
+   "plural": "-",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3a",
+  "de": "Zumba® (Sg.), das",
+  "ua": "зумба",
+  "type": "noun",
+  "noun": {
+   "word": "Zumba®",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3a",
+  "de": "raten",
+  "ua": "радити, відгадувати"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3a",
+  "de": "Pommes (Pl.)",
+  "ua": "картопля фрі"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3a",
+  "de": "lecker",
+  "ua": "смачний"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3a",
+  "de": "probieren",
+  "ua": "куштувати, спробувати"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3c",
+  "de": "feiern",
+  "ua": "святкувати"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3c",
+  "de": "Ketchup (Sg.), der",
+  "ua": "кетчуп",
+  "type": "noun",
+  "noun": {
+   "word": "Ketchup",
+   "plural": "Sg.",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3c",
+  "de": "Nachbarin, -nen, die",
+  "ua": "сусідка",
+  "type": "noun",
+  "noun": {
+   "word": "Nachbarin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "3c",
+  "de": "Nachbar, -n, der",
+  "ua": "сусід",
+  "type": "noun",
+  "noun": {
+   "word": "Nachbar",
+   "plural": "-n",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "4",
+  "de": "Computerprogramm,",
+  "ua": "комп’ютерна"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "4",
+  "de": "-e, das",
+  "ua": "програма"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "4",
+  "de": "Filmstar, -s, der",
+  "ua": "кінозірка",
+  "type": "noun",
+  "noun": {
+   "word": "Filmstar",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "4",
+  "de": "Torte, -n, die",
+  "ua": "торт",
+  "type": "noun",
+  "noun": {
+   "word": "Torte",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "4",
+  "de": "Eins, -en, die",
+  "ua": "одиниця",
+  "type": "noun",
+  "noun": {
+   "word": "Eins",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "5",
+  "de": "backen",
+  "ua": "пекти"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "5",
+  "de": "nun",
+  "ua": "тепер, нині"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "5",
+  "de": "eben",
+  "ua": "щойно, якраз"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "6a",
+  "de": "regnen",
+  "ua": "дощити"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "6a",
+  "de": "Zelt, -e, das",
+  "ua": "намет",
+  "type": "noun",
+  "noun": {
+   "word": "Zelt",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "6b",
+  "de": "Autoskooter, -, der",
+  "ua": "скутер",
+  "type": "noun",
+  "noun": {
+   "word": "Autoskooter",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "als",
+  "ua": "коли, як"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "behalten",
+  "ua": "залишати, зберігати"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "Dirndl, -, das",
+  "ua": "німецький національний жіночий костюм",
+  "type": "noun",
+  "noun": {
+   "word": "Dirndl",
+   "plural": "-",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "Familientag, -e, der",
+  "ua": "день родини",
+  "type": "noun",
+  "noun": {
+   "word": "Familientag",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "mitsingen",
+  "ua": "cпівати разом з кимось"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "Riesenrad, das",
+  "ua": "колесо огляду"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "Souvenir, -s, das",
+  "ua": "сувенір",
+  "type": "noun",
+  "noun": {
+   "word": "Souvenir",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "verschenken",
+  "ua": "дарувати"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "Bier, -e, das",
+  "ua": "пиво",
+  "type": "noun",
+  "noun": {
+   "word": "Bier",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "Breze, -n, die",
+  "ua": "крендель",
+  "type": "noun",
+  "noun": {
+   "word": "Breze",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "Herz, -en, das",
+  "ua": "серце",
+  "type": "noun",
+  "noun": {
+   "word": "Herz",
+   "plural": "-en",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "Lebkuchen, -, der",
+  "ua": "пряник",
+  "type": "noun",
+  "noun": {
+   "word": "Lebkuchen",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "Lederhose, -n, die",
+  "ua": "шкіряні штани",
+  "type": "noun",
+  "noun": {
+   "word": "Lederhose",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "Oktoberfest (Sg.), das",
+  "ua": "Октоберфест",
+  "type": "noun",
+  "noun": {
+   "word": "Oktoberfest",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "7",
+  "de": "tragen (Kleidung)",
+  "ua": "носити одяг"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "8",
+  "de": "euch",
+  "ua": "вам вас друга особа множини"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "8",
+  "de": "Volksfest, -e, das",
+  "ua": "наро / дне ( гуляння )",
+  "type": "noun",
+  "noun": {
+   "word": "Volksfest",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "8",
+  "de": "uns",
+  "ua": "нам/нас (перша особа множини)"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "9",
+  "de": "dann",
+  "ua": "тоді, потім"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "9",
+  "de": "außerdem",
+  "ua": "крім того"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "10a",
+  "de": "zu (+ Dativ)",
+  "ua": "до на"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "10a",
+  "de": "Muttertag, -e, der",
+  "ua": "ден, ь матері",
+  "type": "noun",
+  "noun": {
+   "word": "Muttertag",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "10a",
+  "de": "Mama, -s, die",
+  "ua": "мама",
+  "type": "noun",
+  "noun": {
+   "word": "Mama",
+   "plural": "-s",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "1",
+  "de": "Fasching (Sg.), der",
+  "ua": "масниця, карнавал",
+  "type": "noun",
+  "noun": {
+   "word": "Fasching",
+   "plural": "Sg.",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "1",
+  "de": "Fasnacht (Sg.), die",
+  "ua": "карнавал (Тіроль)",
+  "type": "noun",
+  "noun": {
+   "word": "Fasnacht",
+   "plural": "Sg.",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "1",
+  "de": "Halloween (Sg.), das",
+  "ua": "хєлловін",
+  "type": "noun",
+  "noun": {
+   "word": "Halloween",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "1",
+  "de": "Silvester (Sg.), das",
+  "ua": "переддень Нового року",
+  "type": "noun",
+  "noun": {
+   "word": "Silvester",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Lieblingsfest, -e, das",
+  "ua": "улюблене свято",
+  "type": "noun",
+  "noun": {
+   "word": "Lieblingsfest",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Weihnachtskeks, -e, der",
+  "ua": "різдвяне печиво",
+  "type": "noun",
+  "noun": {
+   "word": "Weihnachtskeks",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "einpacken",
+  "ua": "спаковувати"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Glöckchen, - , das",
+  "ua": "дзвіночок",
+  "type": "noun",
+  "noun": {
+   "word": "Glöckchen",
+   "plural": "-",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "klingeln",
+  "ua": "дзвонити"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Flöte, -n, die",
+  "ua": "флейта",
+  "type": "noun",
+  "noun": {
+   "word": "Flöte",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Braten, -, der",
+  "ua": "печення",
+  "type": "noun",
+  "noun": {
+   "word": "Braten",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Knödel, -, der",
+  "ua": "галушки",
+  "type": "noun",
+  "noun": {
+   "word": "Knödel",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Kostüm, -e, das",
+  "ua": "костюм",
+  "type": "noun",
+  "noun": {
+   "word": "Kostüm",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "nähen",
+  "ua": "шити"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "verkleiden (sich)",
+  "ua": "переодягатися"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Pirat, -en, der",
+  "ua": "пірат",
+  "type": "noun",
+  "noun": {
+   "word": "Pirat",
+   "plural": "-en",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Vampir, -e, der",
+  "ua": "вампір",
+  "type": "noun",
+  "noun": {
+   "word": "Vampir",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Umzug, der",
+  "ua": "процесія"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "2",
+  "de": "Mehlsuppe, -n, die",
+  "ua": "борошняний суп",
+  "type": "noun",
+  "noun": {
+   "word": "Mehlsuppe",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "1",
+  "de": "Kostümfest, -e, das",
+  "ua": "костюмоване свято, карнавал",
+  "type": "noun",
+  "noun": {
+   "word": "Kostümfest",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "1",
+  "de": "Reflexivpronomen,",
+  "ua": "- , зворотний"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "1",
+  "de": "das",
+  "ua": "займенник"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "1",
+  "de": "Positionsverb, -en,",
+  "ua": "das дієслово (відмінюване)"
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "1",
+  "de": "Feiertag, -e, der",
+  "ua": "свято",
+  "type": "noun",
+  "noun": {
+   "word": "Feiertag",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 21,
+  "aufgabe": "1",
+  "de": "reflexiv",
+  "ua": "зворотний"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "1a",
+  "de": "wichtig",
+  "ua": "важливий"
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "15",
+  "de": "Krimi, -s, der",
+  "ua": "детектив",
+  "type": "noun",
+  "noun": {
+   "word": "Krimi",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 19,
+  "aufgabe": "15",
+  "de": "Lieblings-T-Shirt, -s, das",
+  "ua": "улюблена футболка",
+  "type": "noun",
+  "noun": {
+   "word": "Lieblings-T-Shirt",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "11a",
+  "de": "Surflehrer, -, der",
+  "ua": "інструктор серфінгу",
+  "type": "noun",
+  "noun": {
+   "word": "Surflehrer",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "11a",
+  "de": "Popstar,-s, der",
+  "ua": "попстар",
+  "type": "noun",
+  "noun": {
+   "word": "Popstar",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "12",
+  "de": "unfreundlich",
+  "ua": "непривітний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "12",
+  "de": "unsympathisch",
+  "ua": "непривабливий"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "14",
+  "de": "Smiley, -s, der",
+  "ua": "смайлик",
+  "type": "noun",
+  "noun": {
+   "word": "Smiley",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "15",
+  "de": "unglücklich",
+  "ua": "нещасний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "15",
+  "de": "unsensibel",
+  "ua": "невразливий"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "15",
+  "de": "unromantisch",
+  "ua": "неромантичний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "18",
+  "de": "sympathisch",
+  "ua": "симпатичний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "Einstieg",
+  "de": "Karnevalszeitung, -en, die",
+  "ua": "карнавальна газета",
+  "type": "noun",
+  "noun": {
+   "word": "Karnevalszeitung",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "Einstieg",
+  "de": "Stelle, -n, die",
+  "ua": "міcце",
+  "type": "noun",
+  "noun": {
+   "word": "Stelle",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "Einstieg",
+  "de": "aktiv",
+  "ua": "активний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "Einstieg",
+  "de": "verschieden",
+  "ua": "різний, різноманітний"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "Einstieg",
+  "de": "Mannschaft, -en, die",
+  "ua": "команда",
+  "type": "noun",
+  "noun": {
+   "word": "Mannschaft",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "Einstieg",
+  "de": "Piratenmannschaft, -en, die",
+  "ua": "піратська команда",
+  "type": "noun",
+  "noun": {
+   "word": "Piratenmannschaft",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "Einstieg",
+  "de": "teilnehmen",
+  "ua": "брати участь"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "Einstieg",
+  "de": "Karnevalsband, -s,",
+  "ua": "die карнавальний ансамбль"
+ },
+ {
+  "lektion": 20,
+  "aufgabe": "Einstieg",
+  "de": "hinterher",
+  "ua": "позаду"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "1",
+  "de": "Kapitän (einer",
+  "ua": "капітан (футбольної"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "1",
+  "de": "Fußballmannschaft), -e, der",
+  "ua": "команди)",
+  "type": "noun",
+  "noun": {
+   "word": "Fußballmannschaft)",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "1",
+  "de": "schießen",
+  "ua": "бити по воротах"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "1",
+  "de": "Torwart, -e, der",
+  "ua": "воротар",
+  "type": "noun",
+  "noun": {
+   "word": "Torwart",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "1",
+  "de": "dribbeln",
+  "ua": "вести м’яч"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2a",
+  "de": "Fußballplatz, der",
+  "ua": "футбольне поле"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2a",
+  "de": "Studio, -s, das",
+  "ua": "студія",
+  "type": "noun",
+  "noun": {
+   "word": "Studio",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2b",
+  "de": "Sprache, -n, die",
+  "ua": "мова",
+  "type": "noun",
+  "noun": {
+   "word": "Sprache",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2b",
+  "de": "(ein) paar",
+  "ua": "пара"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2c",
+  "de": "Land,..er, das",
+  "ua": "країна",
+  "type": "noun",
+  "noun": {
+   "word": "Land",
+   "plural": "..er",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2c",
+  "de": "Marokkaner,-, der",
+  "ua": "марокканець",
+  "type": "noun",
+  "noun": {
+   "word": "Marokkaner",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2c",
+  "de": "Marokkanerin, -nen, die",
+  "ua": "марокканка",
+  "type": "noun",
+  "noun": {
+   "word": "Marokkanerin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2c",
+  "de": "Spanier, -, der",
+  "ua": "іспанець",
+  "type": "noun",
+  "noun": {
+   "word": "Spanier",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2c",
+  "de": "Spanierin, -nen, die",
+  "ua": "іспанка",
+  "type": "noun",
+  "noun": {
+   "word": "Spanierin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2c",
+  "de": "Russe, -n, der",
+  "ua": "росіянин",
+  "type": "noun",
+  "noun": {
+   "word": "Russe",
+   "plural": "-n",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2c",
+  "de": "Russin, -nen, die",
+  "ua": "росіянка",
+  "type": "noun",
+  "noun": {
+   "word": "Russin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "2c",
+  "de": "Ausflug, der",
+  "ua": "прогулянка, екскурсія"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Amerikaner, -, der",
+  "ua": "американець",
+  "type": "noun",
+  "noun": {
+   "word": "Amerikaner",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Amerikanerin, -nen, die",
+  "ua": "американка",
+  "type": "noun",
+  "noun": {
+   "word": "Amerikanerin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Brasilianer, -, der",
+  "ua": "бразилець",
+  "type": "noun",
+  "noun": {
+   "word": "Brasilianer",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Brasilianerin, - nen, die",
+  "ua": "бразилійка",
+  "type": "noun",
+  "noun": {
+   "word": "Brasilianerin",
+   "plural": "- nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Deutsche, -n, die/der",
+  "ua": "німкеня, німець"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Italiener, -, der",
+  "ua": "італієць",
+  "type": "noun",
+  "noun": {
+   "word": "Italiener",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Italienerin, -nen, die",
+  "ua": "італійка",
+  "type": "noun",
+  "noun": {
+   "word": "Italienerin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Türke, -n, der",
+  "ua": "турок",
+  "type": "noun",
+  "noun": {
+   "word": "Türke",
+   "plural": "-n",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Türkin, -nen, die",
+  "ua": "туркеня",
+  "type": "noun",
+  "noun": {
+   "word": "Türkin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Engländer, -, der",
+  "ua": "англієць",
+  "type": "noun",
+  "noun": {
+   "word": "Engländer",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "3",
+  "de": "Engländerin, -nen, die",
+  "ua": "англійка",
+  "type": "noun",
+  "noun": {
+   "word": "Engländerin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "4a",
+  "de": "dürfen",
+  "ua": "могти, сміти, мати дозвіл"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "4a",
+  "de": "jetzt",
+  "ua": "тепер"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "4a",
+  "de": "Ruhe (Sg.), die",
+  "ua": "спокій, відпочинок",
+  "type": "noun",
+  "noun": {
+   "word": "Ruhe",
+   "plural": "Sg.",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "6",
+  "de": "Traumschule, -n, die",
+  "ua": "школа мрії",
+  "type": "noun",
+  "noun": {
+   "word": "Traumschule",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7a",
+  "de": "Action-Film, -e, der",
+  "ua": "гостросюжетний фільм",
+  "type": "noun",
+  "noun": {
+   "word": "Action-Film",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7a",
+  "de": "Roboter, -, der",
+  "ua": "робот",
+  "type": "noun",
+  "noun": {
+   "word": "Roboter",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Weltmeister, -, der",
+  "ua": "чемпіон світу",
+  "type": "noun",
+  "noun": {
+   "word": "Weltmeister",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "technisch",
+  "ua": "технічний"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Universität, -en, die",
+  "ua": "університет",
+  "type": "noun",
+  "noun": {
+   "word": "Universität",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Weltmeisterschaft, -en, die",
+  "ua": "чемпіонат світу",
+  "type": "noun",
+  "noun": {
+   "word": "Weltmeisterschaft",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Endspiel, -e, das",
+  "ua": "фінальна гра",
+  "type": "noun",
+  "noun": {
+   "word": "Endspiel",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "kommunizieren",
+  "ua": "спілкуватися"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "WLAN (Sg.),das",
+  "ua": "доступ в інтернет, вай-фай",
+  "type": "noun",
+  "noun": {
+   "word": "WLAN",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Motor, -en, der",
+  "ua": "мотор",
+  "type": "noun",
+  "noun": {
+   "word": "Motor",
+   "plural": "-en",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Kamera, -s, die",
+  "ua": "камера",
+  "type": "noun",
+  "noun": {
+   "word": "Kamera",
+   "plural": "-s",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Ball, der",
+  "ua": "м’яч"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Torschütze, -n, der",
+  "ua": "автор гола",
+  "type": "noun",
+  "noun": {
+   "word": "Torschütze",
+   "plural": "-n",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "wiegen",
+  "ua": "важити"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Kilo(gramm),-, das",
+  "ua": "кіло(грам)",
+  "type": "noun",
+  "noun": {
+   "word": "Kilo(gramm)",
+   "plural": "-",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "bisschen",
+  "ua": "небагато"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "gegen",
+  "ua": "до, у напряму до, на"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "FC (Abk. f. Fußballclub)",
+  "ua": "ФК (скорочення"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "(Sg.), der",
+  "ua": "футбольний клуб)"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Chance, -n, die",
+  "ua": "шанс",
+  "type": "noun",
+  "noun": {
+   "word": "Chance",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "weiterarbeiten",
+  "ua": "працювати далі"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "besser",
+  "ua": "кращий"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Mensch, -en, der",
+  "ua": "людина",
+  "type": "noun",
+  "noun": {
+   "word": "Mensch",
+   "plural": "-en",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Student, -en, der",
+  "ua": "студент",
+  "type": "noun",
+  "noun": {
+   "word": "Student",
+   "plural": "-en",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "7b",
+  "de": "Studentin, -nen, die",
+  "ua": "студентка",
+  "type": "noun",
+  "noun": {
+   "word": "Studentin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "9",
+  "de": "Rock-Star, -s, der",
+  "ua": "рок-зірка",
+  "type": "noun",
+  "noun": {
+   "word": "Rock-Star",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "9",
+  "de": "Jockey, -s, der",
+  "ua": "жокей",
+  "type": "noun",
+  "noun": {
+   "word": "Jockey",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "9",
+  "de": "Ballett (Sg.), das",
+  "ua": "балет",
+  "type": "noun",
+  "noun": {
+   "word": "Ballett",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "10",
+  "de": "Zentimeter (=cm), -, der",
+  "ua": "сантиметр",
+  "type": "noun",
+  "noun": {
+   "word": "Zentimeter (=cm)",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "10",
+  "de": "leicht",
+  "ua": "легкий, неважкий"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "10",
+  "de": "schwer",
+  "ua": "важкий, тяжкий"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "11",
+  "de": "Fotomodell, -e, das",
+  "ua": "фотомодель",
+  "type": "noun",
+  "noun": {
+   "word": "Fotomodell",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "11",
+  "de": "Gepard, -e, der",
+  "ua": "гепард",
+  "type": "noun",
+  "noun": {
+   "word": "Gepard",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "11",
+  "de": "So … wie",
+  "ua": "так само … як"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "11",
+  "de": "sogar",
+  "ua": "навіть"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "11",
+  "de": "Unsinn (Sg.), der",
+  "ua": "ніcенітниця",
+  "type": "noun",
+  "noun": {
+   "word": "Unsinn",
+   "plural": "Sg.",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "11",
+  "de": "stimmen",
+  "ua": "голосувати"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "11",
+  "de": "recht haben",
+  "ua": "мати рацію"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1a",
+  "de": "Schloss, das",
+  "ua": "замок"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1a",
+  "de": "Liebe, -n, die",
+  "ua": "любов",
+  "type": "noun",
+  "noun": {
+   "word": "Liebe",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1a",
+  "de": "auf jeden/keinen Fall",
+  "ua": "у будь-якому випадку/ні за яких обставин"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1a",
+  "de": "Rose, -n, die",
+  "ua": "троянда",
+  "type": "noun",
+  "noun": {
+   "word": "Rose",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1a",
+  "de": "Datum (Sg.), das",
+  "ua": "дата",
+  "type": "noun",
+  "noun": {
+   "word": "Datum",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "Italien (Sg.), das",
+  "ua": "Iталія",
+  "type": "noun",
+  "noun": {
+   "word": "Italien",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "Liebesschloss, das",
+  "ua": "любовний замок"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "aufhängen",
+  "ua": "вішати"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "werfen",
+  "ua": "кидати"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "Schlüssel, -, der",
+  "ua": "ключ",
+  "type": "noun",
+  "noun": {
+   "word": "Schlüssel",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "Tonne, -n, die",
+  "ua": "тонна",
+  "type": "noun",
+  "noun": {
+   "word": "Tonne",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "immer noch",
+  "ua": "все ще"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "kein- … mehr",
+  "ua": "ніякий … більше"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "erlauben",
+  "ua": "дозволяти"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "nicht mehr",
+  "ua": "більше не"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "verboten sein",
+  "ua": "бути забороненим"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "zum Beispiel",
+  "ua": "наприклад"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "wegnehmen",
+  "ua": "забирати"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "Umfrage, -n, die",
+  "ua": "опитування",
+  "type": "noun",
+  "noun": {
+   "word": "Umfrage",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "die meisten",
+  "ua": "більшість"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "mitnehmen",
+  "ua": "брати із собою"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "Person, -en, die",
+  "ua": "персона",
+  "type": "noun",
+  "noun": {
+   "word": "Person",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "1b",
+  "de": "Paar, -e, das",
+  "ua": "пара",
+  "type": "noun",
+  "noun": {
+   "word": "Paar",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "3b",
+  "de": "Haus, das",
+  "ua": "дім"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "3b",
+  "de": "Graffiti, -s, das",
+  "ua": "графіті",
+  "type": "noun",
+  "noun": {
+   "word": "Graffiti",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "3b",
+  "de": "laut",
+  "ua": "гучний"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "4",
+  "de": "Ecke, -n, die",
+  "ua": "ріг, кут",
+  "type": "noun",
+  "noun": {
+   "word": "Ecke",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "4",
+  "de": "bis zu (lokal)",
+  "ua": "до"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "4",
+  "de": "Ampel, -n, die",
+  "ua": "світлофор",
+  "type": "noun",
+  "noun": {
+   "word": "Ampel",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "4",
+  "de": "Kreuzung, -en, die",
+  "ua": "перехрестя",
+  "type": "noun",
+  "noun": {
+   "word": "Kreuzung",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "5b",
+  "de": "also",
+  "ua": "отже"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "5b",
+  "de": "aufpassen",
+  "ua": "бути уважним"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "5b",
+  "de": "Gasse, -n, die",
+  "ua": "провулок",
+  "type": "noun",
+  "noun": {
+   "word": "Gasse",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "5b",
+  "de": "Fischmarkt, der",
+  "ua": "рибний ринок"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "5b",
+  "de": "Nähe (Sg.), die",
+  "ua": "близкість",
+  "type": "noun",
+  "noun": {
+   "word": "Nähe",
+   "plural": "Sg.",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "5b",
+  "de": "Kirche, -n, die",
+  "ua": "церква",
+  "type": "noun",
+  "noun": {
+   "word": "Kirche",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "5b",
+  "de": "kompliziert",
+  "ua": "складний"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "7a",
+  "de": "gut, besser, am",
+  "ua": "добрий, кращий,"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "7a",
+  "de": "besten",
+  "ua": "найкращий"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "9",
+  "de": "hässlich",
+  "ua": "негарний, огидний"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "Aufgabe, -n, die",
+  "ua": "завдання",
+  "type": "noun",
+  "noun": {
+   "word": "Aufgabe",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "Aufsatz, der",
+  "ua": "твір"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "Thema, Themen, das",
+  "ua": "тема, теми",
+  "type": "noun",
+  "noun": {
+   "word": "Thema",
+   "plural": "Themen",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "Handyverbot, -e, das",
+  "ua": "заборона мобільного телефона",
+  "type": "noun",
+  "noun": {
+   "word": "Handyverbot",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "vorbereiten",
+  "ua": "(під)готувати(ся)"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "Vokabeltest, -s, der",
+  "ua": "лексичний тест",
+  "type": "noun",
+  "noun": {
+   "word": "Vokabeltest",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "korrigieren",
+  "ua": "виправляти"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "Diktat, -e, das",
+  "ua": "диктант",
+  "type": "noun",
+  "noun": {
+   "word": "Diktat",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "Chemie (Sg.), die",
+  "ua": "хімія",
+  "type": "noun",
+  "noun": {
+   "word": "Chemie",
+   "plural": "Sg.",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "Formel, -n, die",
+  "ua": "формула",
+  "type": "noun",
+  "noun": {
+   "word": "Formel",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1",
+  "de": "Notiz, -en, die",
+  "ua": "запис, примітка",
+  "type": "noun",
+  "noun": {
+   "word": "Notiz",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2c",
+  "de": "aufhaben",
+  "ua": "бути відкритим"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2c",
+  "de": "sollen",
+  "ua": "бути забов’язаним"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2c",
+  "de": "Argument, -e, das",
+  "ua": "аргумент",
+  "type": "noun",
+  "noun": {
+   "word": "Argument",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2c",
+  "de": "dafür (sein)",
+  "ua": "бути за"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2c",
+  "de": "dagegen (sein)",
+  "ua": "бути проти"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2c",
+  "de": "Seite, -n, die",
+  "ua": "бік, сторона",
+  "type": "noun",
+  "noun": {
+   "word": "Seite",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2c",
+  "de": "schwierig",
+  "ua": "важкий"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2c",
+  "de": "wahrscheinlich",
+  "ua": "ймовірний"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2c",
+  "de": "Lösung, -en, die",
+  "ua": "рішення",
+  "type": "noun",
+  "noun": {
+   "word": "Lösung",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2c",
+  "de": "erklären",
+  "ua": "пояснювати"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "4a",
+  "de": "Teller, -, der",
+  "ua": "тарілка",
+  "type": "noun",
+  "noun": {
+   "word": "Teller",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "4a",
+  "de": "Tasse, -n, die",
+  "ua": "чашка, філіжанка",
+  "type": "noun",
+  "noun": {
+   "word": "Tasse",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "4a",
+  "de": "Messer, -, das",
+  "ua": "ніж",
+  "type": "noun",
+  "noun": {
+   "word": "Messer",
+   "plural": "-",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "4a",
+  "de": "Gabel, -n, die",
+  "ua": "виделка",
+  "type": "noun",
+  "noun": {
+   "word": "Gabel",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "4a",
+  "de": "Löffel, -, der",
+  "ua": "ложка",
+  "type": "noun",
+  "noun": {
+   "word": "Löffel",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "4a",
+  "de": "Stäbchen (Pl.)",
+  "ua": "палички"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "4a",
+  "de": "stellen",
+  "ua": "ставити"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "4c",
+  "de": "legen",
+  "ua": "класти"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "5",
+  "de": "Joghurt, -s, der",
+  "ua": "йогурт",
+  "type": "noun",
+  "noun": {
+   "word": "Joghurt",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "5",
+  "de": "Ja, genau",
+  "ua": "Саме так."
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "Klassenzimmer, -, das",
+  "ua": "класна кімната",
+  "type": "noun",
+  "noun": {
+   "word": "Klassenzimmer",
+   "plural": "-",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "Ausland (Sg.), das",
+  "ua": "закордонна країна",
+  "type": "noun",
+  "noun": {
+   "word": "Ausland",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "stattfinden",
+  "ua": "відбуватися, знаходитися"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "Internetschüler, -, der",
+  "ua": "інтернет школяр",
+  "type": "noun",
+  "noun": {
+   "word": "Internetschüler",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "aussuchen",
+  "ua": "вибирати"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "kontrollieren",
+  "ua": "контролювати"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "Übung, -en, die",
+  "ua": "вправа",
+  "type": "noun",
+  "noun": {
+   "word": "Übung",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "Internetschule, -n,",
+  "ua": "die інтернет-школа"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "Stundenplan, ..e, der",
+  "ua": "розклад уроків",
+  "type": "noun",
+  "noun": {
+   "word": "Stundenplan",
+   "plural": "..e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "Prüfung, -en, die",
+  "ua": "іспит",
+  "type": "noun",
+  "noun": {
+   "word": "Prüfung",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "Zeugnis, -se, das",
+  "ua": "атестат, свідоцтво",
+  "type": "noun",
+  "noun": {
+   "word": "Zeugnis",
+   "plural": "-se",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "denn",
+  "ua": "оскільки"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "verreisen",
+  "ua": "від’їжджати"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "lange",
+  "ua": "довго"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "Krankenhaus, das",
+  "ua": "лікарня"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "8a",
+  "de": "Mitschüler, -, der",
+  "ua": "однокласник",
+  "type": "noun",
+  "noun": {
+   "word": "Mitschüler",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1a",
+  "de": "Prozent, -e, das",
+  "ua": "відсоток",
+  "type": "noun",
+  "noun": {
+   "word": "Prozent",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1b",
+  "de": "Schulstress (Sg.), der",
+  "ua": "шкільний стрес",
+  "type": "noun",
+  "noun": {
+   "word": "Schulstress",
+   "plural": "Sg.",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "1b",
+  "de": "sozial",
+  "ua": "соціальний"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Gesamtschule, -n, die",
+  "ua": "загальна школа",
+  "type": "noun",
+  "noun": {
+   "word": "Gesamtschule",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Spielenachmittag, -e, der",
+  "ua": "піcляобідня гра",
+  "type": "noun",
+  "noun": {
+   "word": "Spielenachmittag",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Erfahrung, -en, die",
+  "ua": "досвід",
+  "type": "noun",
+  "noun": {
+   "word": "Erfahrung",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Altersheim, -e, das",
+  "ua": "будинок для людей похилого віку",
+  "type": "noun",
+  "noun": {
+   "word": "Altersheim",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Pate, -n, der",
+  "ua": "хрещений",
+  "type": "noun",
+  "noun": {
+   "word": "Pate",
+   "plural": "-n",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Skateplatz, der",
+  "ua": "скейт-майданчик"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Tutor, -en, der",
+  "ua": "наставник",
+  "type": "noun",
+  "noun": {
+   "word": "Tutor",
+   "plural": "-en",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Komparativ, -e, der",
+  "ua": "вищий ступінь",
+  "type": "noun",
+  "noun": {
+   "word": "Komparativ",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Superlativ, -e, der",
+  "ua": "найвищий ступінь",
+  "type": "noun",
+  "noun": {
+   "word": "Superlativ",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Konjunktion, -en, die",
+  "ua": "сполучник",
+  "type": "noun",
+  "noun": {
+   "word": "Konjunktion",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "2",
+  "de": "Nationalität, -en, die",
+  "ua": "національніcть",
+  "type": "noun",
+  "noun": {
+   "word": "Nationalität",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "4",
+  "de": "geben",
+  "ua": "давати"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "6a",
+  "de": "Afrikanerin, -nen, die",
+  "ua": "африканка",
+  "type": "noun",
+  "noun": {
+   "word": "Afrikanerin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "6a",
+  "de": "Australier, -, der",
+  "ua": "австралієць",
+  "type": "noun",
+  "noun": {
+   "word": "Australier",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "6a",
+  "de": "Bulgarin, -nen, die",
+  "ua": "болгарка",
+  "type": "noun",
+  "noun": {
+   "word": "Bulgarin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "6a",
+  "de": "Chinese, -n, der",
+  "ua": "китаєць",
+  "type": "noun",
+  "noun": {
+   "word": "Chinese",
+   "plural": "-n",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "16",
+  "de": "Länge, -n, die",
+  "ua": "довжина",
+  "type": "noun",
+  "noun": {
+   "word": "Länge",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "16",
+  "de": "Tempo (Sg.), das",
+  "ua": "темп",
+  "type": "noun",
+  "noun": {
+   "word": "Tempo",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "16",
+  "de": "Knoten (Geschwindig-",
+  "ua": "вузол (швидкість)"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "16",
+  "de": "Diamant, -en, der",
+  "ua": "діамант",
+  "type": "noun",
+  "noun": {
+   "word": "Diamant",
+   "plural": "-en",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "16",
+  "de": "Karat (Sg.), das",
+  "ua": "карат",
+  "type": "noun",
+  "noun": {
+   "word": "Karat",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "16",
+  "de": "Preis, -e, der",
+  "ua": "ціна",
+  "type": "noun",
+  "noun": {
+   "word": "Preis",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "17a",
+  "de": "Dinosaurier, -, der",
+  "ua": "динозавр",
+  "type": "noun",
+  "noun": {
+   "word": "Dinosaurier",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "17a",
+  "de": "T-Rex (Sg.), der",
+  "ua": "Ti-Рекс",
+  "type": "noun",
+  "noun": {
+   "word": "T-Rex",
+   "plural": "Sg.",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "17a",
+  "de": "Giraffe, -n, die",
+  "ua": "жирафа",
+  "type": "noun",
+  "noun": {
+   "word": "Giraffe",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "17a",
+  "de": "Eule, -n, die",
+  "ua": "сова",
+  "type": "noun",
+  "noun": {
+   "word": "Eule",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "17a",
+  "de": "Delfin, -e, der",
+  "ua": "дельфін",
+  "type": "noun",
+  "noun": {
+   "word": "Delfin",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "17a",
+  "de": "Schildkröte, -n, die",
+  "ua": "черепаха",
+  "type": "noun",
+  "noun": {
+   "word": "Schildkröte",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "17a",
+  "de": "Untersuchung, -en, die",
+  "ua": "дослідження",
+  "type": "noun",
+  "noun": {
+   "word": "Untersuchung",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "17b",
+  "de": "genauso",
+  "ua": "точнісінько"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "18",
+  "de": "Dollar, -s, der",
+  "ua": "долар",
+  "type": "noun",
+  "noun": {
+   "word": "Dollar",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "19",
+  "de": "Größe, -n, die",
+  "ua": "величина, розмір",
+  "type": "noun",
+  "noun": {
+   "word": "Größe",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "19",
+  "de": "Gewicht, -e, das",
+  "ua": "вага",
+  "type": "noun",
+  "noun": {
+   "word": "Gewicht",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "19",
+  "de": "km/h",
+  "ua": "kм/на годину"
+ },
+ {
+  "lektion": 22,
+  "aufgabe": "23",
+  "de": "studieren",
+  "ua": "вивчати"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "9a",
+  "de": "Tennisplatz, der",
+  "ua": "тенісний майданчик"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "13b",
+  "de": "am liebsten",
+  "ua": "найприємніше"
+ },
+ {
+  "lektion": 23,
+  "aufgabe": "15",
+  "de": "Baujahr, -e, das",
+  "ua": "рік будівництва",
+  "type": "noun",
+  "noun": {
+   "word": "Baujahr",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "20",
+  "de": "fremd",
+  "ua": "чужий"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Audio, -s, das",
+  "ua": "аудіo",
+  "type": "noun",
+  "noun": {
+   "word": "Audio",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "MP3-File, -s, das",
+  "ua": "мп3-файл",
+  "type": "noun",
+  "noun": {
+   "word": "MP3-File",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Style, -s, der",
+  "ua": "стиль",
+  "type": "noun",
+  "noun": {
+   "word": "Style",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Medien-AG, -s, die",
+  "ua": "медіа група",
+  "type": "noun",
+  "noun": {
+   "word": "Medien-AG",
+   "plural": "-s",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Star, -s, der",
+  "ua": "зірка (кіно)",
+  "type": "noun",
+  "noun": {
+   "word": "Star",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "wunderbar",
+  "ua": "чудовий"
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Blog, -s, der",
+  "ua": "блог",
+  "type": "noun",
+  "noun": {
+   "word": "Blog",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Webseite, -n, die",
+  "ua": "веб-сторінка",
+  "type": "noun",
+  "noun": {
+   "word": "Webseite",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Mikro, -s, das",
+  "ua": "мікрофон",
+  "type": "noun",
+  "noun": {
+   "word": "Mikro",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Chat-Freund, -e, der",
+  "ua": "чат-друг",
+  "type": "noun",
+  "noun": {
+   "word": "Chat-Freund",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Webcam, -s, die",
+  "ua": "вебкамера",
+  "type": "noun",
+  "noun": {
+   "word": "Webcam",
+   "plural": "-s",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Headset, -s, das",
+  "ua": "гарнітура, навушники",
+  "type": "noun",
+  "noun": {
+   "word": "Headset",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 24,
+  "aufgabe": "Einstieg",
+  "de": "Maus (Computer), ..e, die",
+  "ua": "мишка",
+  "type": "noun",
+  "noun": {
+   "word": "Maus (Computer)",
+   "plural": "..e",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Medien (Pl.)",
+  "ua": "засоби масової інформації"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "AG, -s, die",
+  "ua": "АТ (акціонерне товариство)",
+  "type": "noun",
+  "noun": {
+   "word": "AG",
+   "plural": "-s",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "drehen (einen Film)",
+  "ua": "знімати фільм"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Homepage, -s, die",
+  "ua": "сайт",
+  "type": "noun",
+  "noun": {
+   "word": "Homepage",
+   "plural": "-s",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "bearbeiten",
+  "ua": "обробляти"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Interview, -s, das",
+  "ua": "інтерв’ю",
+  "type": "noun",
+  "noun": {
+   "word": "Interview",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Kameramann, der",
+  "ua": "кінооператор"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Podcast,-s, der",
+  "ua": "подкаст",
+  "type": "noun",
+  "noun": {
+   "word": "Podcast",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "schneiden",
+  "ua": "різати, відрізати"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Leiter, -, der",
+  "ua": "керівник",
+  "type": "noun",
+  "noun": {
+   "word": "Leiter",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "organisieren",
+  "ua": "організовувати"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Ausstellung, -en, die",
+  "ua": "виставка",
+  "type": "noun",
+  "noun": {
+   "word": "Ausstellung",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Foto-Ausstellung, -en, die",
+  "ua": "фотовиставка",
+  "type": "noun",
+  "noun": {
+   "word": "Foto-Ausstellung",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Lehrerwitz, -e, der",
+  "ua": "жарт вчителя",
+  "type": "noun",
+  "noun": {
+   "word": "Lehrerwitz",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Film, -e, der",
+  "ua": "фільм",
+  "type": "noun",
+  "noun": {
+   "word": "Film",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Teilnehmer, -, der",
+  "ua": "учасник",
+  "type": "noun",
+  "noun": {
+   "word": "Teilnehmer",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Teilnehmerin, -nen, die",
+  "ua": "учасниця",
+  "type": "noun",
+  "noun": {
+   "word": "Teilnehmerin",
+   "plural": "-nen",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Kontakt, -e, der",
+  "ua": "контакт",
+  "type": "noun",
+  "noun": {
+   "word": "Kontakt",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Projekt, -e, das",
+  "ua": "проект",
+  "type": "noun",
+  "noun": {
+   "word": "Projekt",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Orchester, - , das",
+  "ua": "оркестр",
+  "type": "noun",
+  "noun": {
+   "word": "Orchester",
+   "plural": "-",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "1",
+  "de": "Chor, Chöre, der",
+  "ua": "хор",
+  "type": "noun",
+  "noun": {
+   "word": "Chor",
+   "plural": "Chöre",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "2",
+  "de": "Stadtplan, ..e, der",
+  "ua": "план міста",
+  "type": "noun",
+  "noun": {
+   "word": "Stadtplan",
+   "plural": "..e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "2",
+  "de": "googeln",
+  "ua": "гуглити"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "2",
+  "de": "herunterladen",
+  "ua": "завантажувати"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "2",
+  "de": "drucken",
+  "ua": "друкувати"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "2",
+  "de": "kopieren",
+  "ua": "копіювати"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "2",
+  "de": "Datei, -en, die",
+  "ua": "масив даних, файл",
+  "type": "noun",
+  "noun": {
+   "word": "Datei",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "2",
+  "de": "speichern",
+  "ua": "зберігати, запам’ятовувати"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "3",
+  "de": "chatten",
+  "ua": "розвомляти в чаті"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "3",
+  "de": "surfen (im Internet)",
+  "ua": "шукати (в інтернеті)"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "4a",
+  "de": "jemand",
+  "ua": "хто-небудь"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "4a",
+  "de": "Interesse, -n, das",
+  "ua": "інтерес",
+  "type": "noun",
+  "noun": {
+   "word": "Interesse",
+   "plural": "-n",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "4b",
+  "de": "Raum, der",
+  "ua": "простір, приміщення"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "5a",
+  "de": "heute früh",
+  "ua": "сьогодні вранці"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "5a",
+  "de": "Blatt, das",
+  "ua": "лист, аркуш"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "5a",
+  "de": "Papier, -e, das",
+  "ua": "папір",
+  "type": "noun",
+  "noun": {
+   "word": "Papier",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "6a",
+  "de": "Stick, -s, der",
+  "ua": "флешка",
+  "type": "noun",
+  "noun": {
+   "word": "Stick",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "6a",
+  "de": "unbedingt",
+  "ua": "безумовний"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "6a",
+  "de": "hinter",
+  "ua": "за, позаду"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "6a",
+  "de": "neben",
+  "ua": "біля"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "6a",
+  "de": "zwischen (lokal)",
+  "ua": "поміж, серед"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "6a",
+  "de": "unter",
+  "ua": "під"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "6a",
+  "de": "wenigstens",
+  "ua": "принаймні"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "6c",
+  "de": "über",
+  "ua": "через, по, над"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "6c",
+  "de": "vor (lokal)",
+  "ua": "перед, до, під"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "6c",
+  "de": "auf (lokal)",
+  "ua": "на (прийменник місця)"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "7",
+  "de": "Stift, -e, der",
+  "ua": "олівець",
+  "type": "noun",
+  "noun": {
+   "word": "Stift",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "7",
+  "de": "in (lokal)",
+  "ua": "в (прийменник місця)"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "7",
+  "de": "an (lokal)",
+  "ua": "на, за, в (прийменник місця)"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "8",
+  "de": "Mikrofon, -e, das",
+  "ua": "мікрофон",
+  "type": "noun",
+  "noun": {
+   "word": "Mikrofon",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "1c",
+  "de": "direkt",
+  "ua": "прямий"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "1c",
+  "de": "reden",
+  "ua": "говорити"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "1c",
+  "de": "alles",
+  "ua": "все"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "1c",
+  "de": "besonders",
+  "ua": "особливо"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "1c",
+  "de": "Link, -s, der",
+  "ua": "посилання",
+  "type": "noun",
+  "noun": {
+   "word": "Link",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "Service, -s, der",
+  "ua": "сервіс",
+  "type": "noun",
+  "noun": {
+   "word": "Service",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "Wettbewerb, -e, der",
+  "ua": "змагання",
+  "type": "noun",
+  "noun": {
+   "word": "Wettbewerb",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "kreativ",
+  "ua": "творчий"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "Medienprojekt, -e, das",
+  "ua": "медіапроект",
+  "type": "noun",
+  "noun": {
+   "word": "Medienprojekt",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "Medienakademie, -n, die",
+  "ua": "медійна академія",
+  "type": "noun",
+  "noun": {
+   "word": "Medienakademie",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "Medienmacher, -, der",
+  "ua": "медійник",
+  "type": "noun",
+  "noun": {
+   "word": "Medienmacher",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "Alter (Sg.), das",
+  "ua": "вік",
+  "type": "noun",
+  "noun": {
+   "word": "Alter",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "Finale, -, das",
+  "ua": "фінал",
+  "type": "noun",
+  "noun": {
+   "word": "Finale",
+   "plural": "-",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "programmieren",
+  "ua": "програмувати"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "Videofilm, -e, der",
+  "ua": "відеофільм",
+  "type": "noun",
+  "noun": {
+   "word": "Videofilm",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "online",
+  "ua": "онлайн"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4a",
+  "de": "Information, -en, die",
+  "ua": "інформація",
+  "type": "noun",
+  "noun": {
+   "word": "Information",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "4b",
+  "de": "aktuell",
+  "ua": "актуальний"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "5a",
+  "de": "Antwort, -en, die",
+  "ua": "відповідь",
+  "type": "noun",
+  "noun": {
+   "word": "Antwort",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "5a",
+  "de": "Akademie, -n, die",
+  "ua": "академія",
+  "type": "noun",
+  "noun": {
+   "word": "Akademie",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "5a",
+  "de": "drinnen",
+  "ua": "всередині"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "5a",
+  "de": "filmen",
+  "ua": "фільмувати"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "5a",
+  "de": "Schulhof, der",
+  "ua": "шкільний двір"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "5a",
+  "de": "Schülerband, -s, die",
+  "ua": "шкільний ансамбль",
+  "type": "noun",
+  "noun": {
+   "word": "Schülerband",
+   "plural": "-s",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "5a",
+  "de": "Titel, -, der",
+  "ua": "назва",
+  "type": "noun",
+  "noun": {
+   "word": "Titel",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "5a",
+  "de": "Kleidung (Sg.), die",
+  "ua": "одяг",
+  "type": "noun",
+  "noun": {
+   "word": "Kleidung",
+   "plural": "Sg.",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "5a",
+  "de": "Taschengeld (Sg.), das",
+  "ua": "кишенькові гроші",
+  "type": "noun",
+  "noun": {
+   "word": "Taschengeld",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "5a",
+  "de": "Gruppe, -n, die",
+  "ua": "група",
+  "type": "noun",
+  "noun": {
+   "word": "Gruppe",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "6a",
+  "de": "Klassenfahrt, -en, die",
+  "ua": "шкільна поїздка",
+  "type": "noun",
+  "noun": {
+   "word": "Klassenfahrt",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "7a",
+  "de": "Los!",
+  "ua": "Давай!"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "7a",
+  "de": "heiß",
+  "ua": "гарячий"
+ },
+ {
+  "lektion": 26,
+  "aufgabe": "7a",
+  "de": "zu (+ Adjektiv)",
+  "ua": "Занадто (+ прикметник)"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "2",
+  "de": "dass",
+  "ua": "що"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "2",
+  "de": "Koffer, -, der",
+  "ua": "валіза",
+  "type": "noun",
+  "noun": {
+   "word": "Koffer",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "3a",
+  "de": "bestellen",
+  "ua": "замовляти"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "3a",
+  "de": "Eiscafé, -s, das",
+  "ua": "кафе-морозиво",
+  "type": "noun",
+  "noun": {
+   "word": "Eiscafé",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "3a",
+  "de": "Getränk, -e, das",
+  "ua": "напій",
+  "type": "noun",
+  "noun": {
+   "word": "Getränk",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "3b",
+  "de": "meinen",
+  "ua": "думати, мати на увазі"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "3b",
+  "de": "vorschlagen",
+  "ua": "пропонувати"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "4",
+  "de": "Fotokurs, -e, der",
+  "ua": "фотокурс",
+  "type": "noun",
+  "noun": {
+   "word": "Fotokurs",
+   "plural": "-e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "4",
+  "de": "Afrika (Sg.), das",
+  "ua": "Африка",
+  "type": "noun",
+  "noun": {
+   "word": "Afrika",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "4",
+  "de": "Videokamera, -s, die",
+  "ua": "відеокамера",
+  "type": "noun",
+  "noun": {
+   "word": "Videokamera",
+   "plural": "-s",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Jugendhaus, das",
+  "ua": "Хостел, будинок молоді"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Schulausflug, der",
+  "ua": "шкільна екскурсія"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "ruhig",
+  "ua": "спокійний"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "sauber",
+  "ua": "чистий"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "bieten",
+  "ua": "пропонувати"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "WC, -s, das",
+  "ua": "убиральня",
+  "type": "noun",
+  "noun": {
+   "word": "WC",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Seminarraum,..e, der",
+  "ua": "приміщення для семінарських занять",
+  "type": "noun",
+  "noun": {
+   "word": "Seminarraum",
+   "plural": "..e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Aufenthaltsraum, ..e, der",
+  "ua": "кімната відпочинку",
+  "type": "noun",
+  "noun": {
+   "word": "Aufenthaltsraum",
+   "plural": "..e",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Restaurant, -s, das",
+  "ua": "ресторан",
+  "type": "noun",
+  "noun": {
+   "word": "Restaurant",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Zentrum, Zentren, das",
+  "ua": "центр, центри",
+  "type": "noun",
+  "noun": {
+   "word": "Zentrum",
+   "plural": "Zentren",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Zoo, -s, der",
+  "ua": "зоопарк",
+  "type": "noun",
+  "noun": {
+   "word": "Zoo",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Radtour, -en, die",
+  "ua": "велотуризм",
+  "type": "noun",
+  "noun": {
+   "word": "Radtour",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "kostenlos",
+  "ua": "безкоштовний"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "informieren",
+  "ua": "інформувати"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Schulprogramm, -e, das",
+  "ua": "шкільна програма",
+  "type": "noun",
+  "noun": {
+   "word": "Schulprogramm",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Projektwoche, -n, die",
+  "ua": "проєктний тиждень",
+  "type": "noun",
+  "noun": {
+   "word": "Projektwoche",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "Museum, Museen, das",
+  "ua": "музей",
+  "type": "noun",
+  "noun": {
+   "word": "Museum",
+   "plural": "Museen",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5a",
+  "de": "offen",
+  "ua": "відкритий"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5b",
+  "de": "Jugendherberge, -n,",
+  "ua": "хостел, молодіжна"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "5b",
+  "de": "die",
+  "ua": "турбаза"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "6",
+  "de": "Hotel, -s, das",
+  "ua": "готель",
+  "type": "noun",
+  "noun": {
+   "word": "Hotel",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "7a",
+  "de": "Radio, -s, das",
+  "ua": "радіо",
+  "type": "noun",
+  "noun": {
+   "word": "Radio",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "7a",
+  "de": "Fernseher, -, der",
+  "ua": "телевізор",
+  "type": "noun",
+  "noun": {
+   "word": "Fernseher",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "7a",
+  "de": "Spielekonsole, -n, die",
+  "ua": "ігрова приставка",
+  "type": "noun",
+  "noun": {
+   "word": "Spielekonsole",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "7a",
+  "de": "Safe, -s, der",
+  "ua": "сейф",
+  "type": "noun",
+  "noun": {
+   "word": "Safe",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "7a",
+  "de": "Frühstücksbuffet, -s,",
+  "ua": "сніданок “шведський"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "7a",
+  "de": "das",
+  "ua": "стіл”"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "7a",
+  "de": "der",
+  "ua": "дитячий майданчик"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "7a",
+  "de": "Volleyballplatz,",
+  "ua": "волейбольний"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "7a",
+  "de": "der",
+  "ua": "майданчик"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "8a",
+  "de": "Jugendhotel, -s, das",
+  "ua": "хостел",
+  "type": "noun",
+  "noun": {
+   "word": "Jugendhotel",
+   "plural": "-s",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "8a",
+  "de": "leiten",
+  "ua": "керувати, вести, спрямовувати"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "8b",
+  "de": "abschließen",
+  "ua": "замикати на ключ, завершувати"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "8c",
+  "de": "zwischen (temporal)",
+  "ua": "(по)між, серед"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "9a",
+  "de": "stören",
+  "ua": "заважати"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "9a",
+  "de": "morgens",
+  "ua": "вранці, щоранку"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "9a",
+  "de": "mittags",
+  "ua": "опівдні"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "9a",
+  "de": "nachmittags",
+  "ua": "по обіді, після обіду"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "9b",
+  "de": "Regel, -n, die",
+  "ua": "правило",
+  "type": "noun",
+  "noun": {
+   "word": "Regel",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "9b",
+  "de": "willkommen",
+  "ua": "бажаний, вітання, прийом гостя"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "9b",
+  "de": "sicher",
+  "ua": "надійний, безпечний"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "Tour, -en, die",
+  "ua": "подорож",
+  "type": "noun",
+  "noun": {
+   "word": "Tour",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "Kugel, -n, die",
+  "ua": "куля, кулька",
+  "type": "noun",
+  "noun": {
+   "word": "Kugel",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "Burg, -en, die",
+  "ua": "фортеця, замок",
+  "type": "noun",
+  "noun": {
+   "word": "Burg",
+   "plural": "-en",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "Schach spielen",
+  "ua": "грати в шахи"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "Atmosphäre, -n, die",
+  "ua": "атмосфера",
+  "type": "noun",
+  "noun": {
+   "word": "Atmosphäre",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "Mozartkugel, -n, die",
+  "ua": "куля Моцарта (цукерка з марципану та нуги)",
+  "type": "noun",
+  "noun": {
+   "word": "Mozartkugel",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "Flughafen, der",
+  "ua": "аеропорт"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "Hangar, -s, der",
+  "ua": "ангар",
+  "type": "noun",
+  "noun": {
+   "word": "Hangar",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "nämlich",
+  "ua": "а саме, той самий, названий"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "Rennwagen, - , der",
+  "ua": "перегоновий автомобіль",
+  "type": "noun",
+  "noun": {
+   "word": "Rennwagen",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "Daumen, -, der",
+  "ua": "великий палець",
+  "type": "noun",
+  "noun": {
+   "word": "Daumen",
+   "plural": "-",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "10",
+  "de": "präsentieren",
+  "ua": "презентувати"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "damals",
+  "ua": "тоді, в той час"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "Geburtshaus, das",
+  "ua": "рідна домівка"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "Geige, -n, die",
+  "ua": "скрипка",
+  "type": "noun",
+  "noun": {
+   "word": "Geige",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "Latein (Sg.), das",
+  "ua": "латина",
+  "type": "noun",
+  "noun": {
+   "word": "Latein",
+   "plural": "Sg.",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "Klavierstück, -e, das",
+  "ua": "п‘єса для фортеп‘яно",
+  "type": "noun",
+  "noun": {
+   "word": "Klavierstück",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "reisen",
+  "ua": "подорожувати"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "letzte",
+  "ua": "останній"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "Oper, -n, die",
+  "ua": "опера",
+  "type": "noun",
+  "noun": {
+   "word": "Oper",
+   "plural": "-n",
+   "article": "die"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "sterben",
+  "ua": "помирати"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "Werk, -e, das",
+  "ua": "справа, твір",
+  "type": "noun",
+  "noun": {
+   "word": "Werk",
+   "plural": "-e",
+   "article": "das"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "trotzdem",
+  "ua": "незважаючи на те, що"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "arm",
+  "ua": "бідний"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "Wechselpräposition,",
+  "ua": "прийменник з"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "1",
+  "de": "-en, die",
+  "ua": "подвійним керуванням"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "16",
+  "de": "circa",
+  "ua": "біля, приблизно"
+ },
+ {
+  "lektion": 25,
+  "aufgabe": "16",
+  "de": "Chef, -s, der",
+  "ua": "шеф, керівник",
+  "type": "noun",
+  "noun": {
+   "word": "Chef",
+   "plural": "-s",
+   "article": "der"
+  }
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "3",
+  "de": "leise",
+  "ua": "тихий"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "15",
+  "de": "vormittags",
+  "ua": "перед обідом"
+ },
+ {
+  "lektion": 27,
+  "aufgabe": "16",
+  "de": "nachts",
+  "ua": "поночах"
+ }
+]
