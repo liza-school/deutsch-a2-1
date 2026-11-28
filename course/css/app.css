@@ -116,7 +116,7 @@ h1 { font-size: 30px; margin: 0 0 4px; line-height: 1.15; }
 .card .ex { margin-top: 10px; padding: 9px 12px; border-radius: 10px; font-size: 15.5px; }
 .card .ex.op { background: var(--onepiece-soft); border-left: 3px solid var(--onepiece); }
 .card .ex.hp { background: var(--potter-soft); border-left: 3px solid var(--potter); }
-.card .ex .uae { display: block; color: var(--text-dim); font-size: 14px; margin-top: 2px; }
+.ex .uae { display: block; color: var(--text-dim); font-size: 14px; margin-top: 2px; }
 .speak { cursor: pointer; border: 0; background: transparent; font-size: 18px; float: right; opacity: .65; }
 .speak:hover { opacity: 1; }
 
