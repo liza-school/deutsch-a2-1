@@ -108,6 +108,7 @@ h1 { font-size: 30px; margin: 0 0 4px; line-height: 1.15; }
   padding: 14px 16px; margin: 0 0 12px; box-shadow: var(--shadow);
 }
 .card .de { font-size: 21px; font-weight: 700; }
+.card .de .wemoji { font-size: 26px; margin-right: 8px; vertical-align: -2px; }
 .card .de .art { font-weight: 700; }
 .art-der { color: var(--der); } .art-die { color: var(--die); } .art-das { color: var(--das); }
 .card .ua { color: var(--text-dim); margin-top: 2px; }

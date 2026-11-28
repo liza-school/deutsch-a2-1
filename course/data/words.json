@@ -231,7 +231,13 @@
   "lektion": 19,
   "aufgabe": "5a",
   "de": "Schrank, der",
-  "ua": "шафа"
+  "ua": "шафа",
+  "type": "noun",
+  "noun": {
+   "word": "Schrank",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 19,
@@ -249,7 +255,13 @@
   "lektion": 19,
   "aufgabe": "5a",
   "de": "Stuhl, der",
-  "ua": "стілець"
+  "ua": "стілець",
+  "type": "noun",
+  "noun": {
+   "word": "Stuhl",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 19,
@@ -303,7 +315,13 @@
   "lektion": 19,
   "aufgabe": "5a",
   "de": "Kühlschrank, der",
-  "ua": "холодильник"
+  "ua": "холодильник",
+  "type": "noun",
+  "noun": {
+   "word": "Kühlschrank",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 19,
@@ -1173,7 +1191,13 @@
   "lektion": 20,
   "aufgabe": "7a",
   "de": "Baum, der",
-  "ua": "дерево"
+  "ua": "дерево",
+  "type": "noun",
+  "noun": {
+   "word": "Baum",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 20,
@@ -1281,13 +1305,25 @@
   "lektion": 21,
   "aufgabe": "2a",
   "de": "Ausgang, der",
-  "ua": "вихід"
+  "ua": "вихід",
+  "type": "noun",
+  "noun": {
+   "word": "Ausgang",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 21,
   "aufgabe": "2a",
   "de": "Eingang, der",
-  "ua": "вхід"
+  "ua": "вхід",
+  "type": "noun",
+  "noun": {
+   "word": "Eingang",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 21,
@@ -1323,7 +1359,13 @@
   "lektion": 21,
   "aufgabe": "3a",
   "de": "Wurst, die",
-  "ua": "ковбаса"
+  "ua": "ковбаса",
+  "type": "noun",
+  "noun": {
+   "word": "Wurst",
+   "plural": "",
+   "article": "die"
+  }
  },
  {
   "lektion": 21,
@@ -1557,7 +1599,13 @@
   "lektion": 21,
   "aufgabe": "7",
   "de": "Riesenrad, das",
-  "ua": "колесо огляду"
+  "ua": "колесо огляду",
+  "type": "noun",
+  "noun": {
+   "word": "Riesenrad",
+   "plural": "",
+   "article": "das"
+  }
  },
  {
   "lektion": 21,
@@ -1905,7 +1953,13 @@
   "lektion": 21,
   "aufgabe": "2",
   "de": "Umzug, der",
-  "ua": "процесія"
+  "ua": "процесія",
+  "type": "noun",
+  "noun": {
+   "word": "Umzug",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 21,
@@ -2193,7 +2247,13 @@
   "lektion": 22,
   "aufgabe": "2a",
   "de": "Fußballplatz, der",
-  "ua": "футбольне поле"
+  "ua": "футбольне поле",
+  "type": "noun",
+  "noun": {
+   "word": "Fußballplatz",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 22,
@@ -2313,7 +2373,13 @@
   "lektion": 22,
   "aufgabe": "2c",
   "de": "Ausflug, der",
-  "ua": "прогулянка, екскурсія"
+  "ua": "прогулянка, екскурсія",
+  "type": "noun",
+  "noun": {
+   "word": "Ausflug",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 22,
@@ -2601,7 +2667,13 @@
   "lektion": 22,
   "aufgabe": "7b",
   "de": "Ball, der",
-  "ua": "м’яч"
+  "ua": "м’яч",
+  "type": "noun",
+  "noun": {
+   "word": "Ball",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 22,
@@ -2841,7 +2913,13 @@
   "lektion": 23,
   "aufgabe": "1a",
   "de": "Schloss, das",
-  "ua": "замок"
+  "ua": "замок",
+  "type": "noun",
+  "noun": {
+   "word": "Schloss",
+   "plural": "",
+   "article": "das"
+  }
  },
  {
   "lektion": 23,
@@ -2901,7 +2979,13 @@
   "lektion": 23,
   "aufgabe": "1b",
   "de": "Liebesschloss, das",
-  "ua": "любовний замок"
+  "ua": "любовний замок",
+  "type": "noun",
+  "noun": {
+   "word": "Liebesschloss",
+   "plural": "",
+   "article": "das"
+  }
  },
  {
   "lektion": 23,
@@ -3033,7 +3117,13 @@
   "lektion": 23,
   "aufgabe": "3b",
   "de": "Haus, das",
-  "ua": "дім"
+  "ua": "дім",
+  "type": "noun",
+  "noun": {
+   "word": "Haus",
+   "plural": "",
+   "article": "das"
+  }
  },
  {
   "lektion": 23,
@@ -3123,7 +3213,13 @@
   "lektion": 23,
   "aufgabe": "5b",
   "de": "Fischmarkt, der",
-  "ua": "рибний ринок"
+  "ua": "рибний ринок",
+  "type": "noun",
+  "noun": {
+   "word": "Fischmarkt",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 23,
@@ -3189,7 +3285,13 @@
   "lektion": 24,
   "aufgabe": "1",
   "de": "Aufsatz, der",
-  "ua": "твір"
+  "ua": "твір",
+  "type": "noun",
+  "noun": {
+   "word": "Aufsatz",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 24,
@@ -3591,7 +3693,13 @@
   "lektion": 24,
   "aufgabe": "8a",
   "de": "Krankenhaus, das",
-  "ua": "лікарня"
+  "ua": "лікарня",
+  "type": "noun",
+  "noun": {
+   "word": "Krankenhaus",
+   "plural": "",
+   "article": "das"
+  }
  },
  {
   "lektion": 24,
@@ -3699,7 +3807,13 @@
   "lektion": 24,
   "aufgabe": "2",
   "de": "Skateplatz, der",
-  "ua": "скейт-майданчик"
+  "ua": "скейт-майданчик",
+  "type": "noun",
+  "noun": {
+   "word": "Skateplatz",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 24,
@@ -4023,7 +4137,13 @@
   "lektion": 23,
   "aufgabe": "9a",
   "de": "Tennisplatz, der",
-  "ua": "тенісний майданчик"
+  "ua": "тенісний майданчик",
+  "type": "noun",
+  "noun": {
+   "word": "Tennisplatz",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 23,
@@ -4257,7 +4377,13 @@
   "lektion": 25,
   "aufgabe": "1",
   "de": "Kameramann, der",
-  "ua": "кінооператор"
+  "ua": "кінооператор",
+  "type": "noun",
+  "noun": {
+   "word": "Kameramann",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 25,
@@ -4503,7 +4629,13 @@
   "lektion": 25,
   "aufgabe": "4b",
   "de": "Raum, der",
-  "ua": "простір, приміщення"
+  "ua": "простір, приміщення",
+  "type": "noun",
+  "noun": {
+   "word": "Raum",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 25,
@@ -4515,7 +4647,13 @@
   "lektion": 25,
   "aufgabe": "5a",
   "de": "Blatt, das",
-  "ua": "лист, аркуш"
+  "ua": "лист, аркуш",
+  "type": "noun",
+  "noun": {
+   "word": "Blatt",
+   "plural": "",
+   "article": "das"
+  }
  },
  {
   "lektion": 25,
@@ -4839,7 +4977,13 @@
   "lektion": 26,
   "aufgabe": "5a",
   "de": "Schulhof, der",
-  "ua": "шкільний двір"
+  "ua": "шкільний двір",
+  "type": "noun",
+  "noun": {
+   "word": "Schulhof",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 26,
@@ -5031,13 +5175,25 @@
   "lektion": 27,
   "aufgabe": "5a",
   "de": "Jugendhaus, das",
-  "ua": "Хостел, будинок молоді"
+  "ua": "Хостел, будинок молоді",
+  "type": "noun",
+  "noun": {
+   "word": "Jugendhaus",
+   "plural": "",
+   "article": "das"
+  }
  },
  {
   "lektion": 27,
   "aufgabe": "5a",
   "de": "Schulausflug, der",
-  "ua": "шкільна екскурсія"
+  "ua": "шкільна екскурсія",
+  "type": "noun",
+  "noun": {
+   "word": "Schulausflug",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 27,
@@ -5445,7 +5601,13 @@
   "lektion": 27,
   "aufgabe": "10",
   "de": "Flughafen, der",
-  "ua": "аеропорт"
+  "ua": "аеропорт",
+  "type": "noun",
+  "noun": {
+   "word": "Flughafen",
+   "plural": "",
+   "article": "der"
+  }
  },
  {
   "lektion": 27,
@@ -5505,7 +5667,13 @@
   "lektion": 27,
   "aufgabe": "1",
   "de": "Geburtshaus, das",
-  "ua": "рідна домівка"
+  "ua": "рідна домівка",
+  "type": "noun",
+  "noun": {
+   "word": "Geburtshaus",
+   "plural": "",
+   "article": "das"
+  }
  },
  {
   "lektion": 27,

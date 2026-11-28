@@ -43,17 +43,18 @@
   // ---- картка слова ----
   function wordCard(w) {
     var head, pl = "";
+    var emo = w.emoji ? '<span class="wemoji">' + w.emoji + "</span>" : "";
     if (w.noun) {
       var a = w.noun.article;
-      head = '<span class="art art-' + a + '">' + a + "</span> " + esc(w.noun.word);
+      head = emo + '<span class="art art-' + a + '">' + a + "</span> " + esc(w.noun.word);
       if (w.noun.plural) pl = '<div class="pl">Pl. ' + esc(w.noun.plural) + "</div>";
     } else {
-      head = esc(w.de);
+      head = emo + esc(w.de);
     }
     var ex = "";
     if (w.example) {
       var th = w.example.theme === "hp" ? "hp" : "op";
-      var icon = th === "hp" ? "🧙" : "🏴‍☠️";
+      var icon = th === "hp" ? "🧙" : "👒";
       ex = '<div class="ex ' + th + '">' + icon + " " + esc(w.example.de) +
            '<span class="uae">' + esc(w.example.ua) + "</span></div>";
     }
@@ -67,7 +68,7 @@
     var ex = "";
     if (v.example) {
       var th = v.example.theme === "hp" ? "hp" : "op";
-      var icon = th === "hp" ? "🧙" : "🏴‍☠️";
+      var icon = th === "hp" ? "🧙" : "👒";
       ex = '<div class="ex ' + th + '" style="margin-top:10px">' + icon + " " + esc(v.example.de) +
            '<span class="uae">' + esc(v.example.ua) + "</span></div>";
     }
@@ -112,7 +113,7 @@
     if (tab === "learn") {
       if (l.bridge) {
         var th = l.bridge.theme === "hp" ? "hp" : "op";
-        var icon = th === "hp" ? "🧙" : "🏴‍☠️";
+        var icon = th === "hp" ? "🧙" : "👒";
         body += '<div class="bridge ' + th + '"><h3>' + icon + " " + esc(l.bridge.title || "Місток") + "</h3>" +
           "<div>" + esc(l.bridge.de) + '</div><div class="uae">' + esc(l.bridge.ua) + "</div></div>";
       }

@@ -101,7 +101,8 @@ COURSE.addLesson({
     "article": "der",
     "word": "Computerkurs",
     "plural": "-e"
-   }
+   },
+   "emoji": "💻"
   },
   {
    "de": "Grüß Gott",
@@ -114,7 +115,8 @@ COURSE.addLesson({
     "article": "das",
     "word": "Fleischpflanzerl",
     "plural": "-"
-   }
+   },
+   "emoji": "🍖"
   },
   {
    "de": "Frikadelle, -n, die",
@@ -123,7 +125,8 @@ COURSE.addLesson({
     "article": "die",
     "word": "Frikadelle",
     "plural": "-n"
-   }
+   },
+   "emoji": "🍖"
   },
   {
    "de": "Semmel, -n, die",
@@ -132,11 +135,18 @@ COURSE.addLesson({
     "article": "die",
     "word": "Semmel",
     "plural": "-n"
-   }
+   },
+   "emoji": "🥐"
   },
   {
    "de": "Schrank, der",
    "ua": "шафа",
+   "noun": {
+    "article": "der",
+    "word": "Schrank",
+    "plural": ""
+   },
+   "emoji": "🗄️",
    "example": {
     "theme": "op",
     "de": "Nami hat einen großen Schrank für ihre Karten.",
@@ -151,6 +161,7 @@ COURSE.addLesson({
     "word": "Bett",
     "plural": "-en"
    },
+   "emoji": "🛏️",
    "example": {
     "theme": "hp",
     "de": "Harry schläft in seinem Bett im Gryffindor-Turm.",
@@ -159,7 +170,13 @@ COURSE.addLesson({
   },
   {
    "de": "Stuhl, der",
-   "ua": "стілець"
+   "ua": "стілець",
+   "noun": {
+    "article": "der",
+    "word": "Stuhl",
+    "plural": ""
+   },
+   "emoji": "🪑"
   },
   {
    "de": "Sessel, -, der",
@@ -168,7 +185,8 @@ COURSE.addLesson({
     "article": "der",
     "word": "Sessel",
     "plural": "-"
-   }
+   },
+   "emoji": "🛋️"
   },
   {
    "de": "Sofa, -s, das",
@@ -178,6 +196,7 @@ COURSE.addLesson({
     "word": "Sofa",
     "plural": "-s"
    },
+   "emoji": "🛋️",
    "example": {
     "theme": "op",
     "de": "Die Mannschaft sitzt auf dem Sofa der Sunny.",
@@ -191,7 +210,8 @@ COURSE.addLesson({
     "article": "der",
     "word": "Schreibtisch",
     "plural": "-e"
-   }
+   },
+   "emoji": "🖥️"
   },
   {
    "de": "Tisch, -e, der",
@@ -200,11 +220,18 @@ COURSE.addLesson({
     "article": "der",
     "word": "Tisch",
     "plural": "-e"
-   }
+   },
+   "emoji": "🍽️"
   },
   {
    "de": "Kühlschrank, der",
-   "ua": "холодильник"
+   "ua": "холодильник",
+   "noun": {
+    "article": "der",
+    "word": "Kühlschrank",
+    "plural": ""
+   },
+   "emoji": "🧊"
   },
   {
    "de": "Regal, -e, das",
@@ -213,7 +240,8 @@ COURSE.addLesson({
     "article": "das",
     "word": "Regal",
     "plural": "-e"
-   }
+   },
+   "emoji": "📚"
   },
   {
    "de": "Spiegel, -, der",
@@ -223,6 +251,7 @@ COURSE.addLesson({
     "word": "Spiegel",
     "plural": "-"
    },
+   "emoji": "🪞",
    "example": {
     "theme": "hp",
     "de": "Harry sieht seine Familie im Spiegel.",
@@ -236,7 +265,8 @@ COURSE.addLesson({
     "article": "der",
     "word": "Teppich",
     "plural": "-e"
-   }
+   },
+   "emoji": "🧶"
   },
   {
    "de": "Wand, ..e, die",
@@ -245,7 +275,8 @@ COURSE.addLesson({
     "article": "die",
     "word": "Wand",
     "plural": "..e"
-   }
+   },
+   "emoji": "🧱"
   },
   {
    "de": "Chaos (Sg.), das",
@@ -263,7 +294,8 @@ COURSE.addLesson({
     "article": "der",
     "word": "Balkon",
     "plural": "-s / -e"
-   }
+   },
+   "emoji": "🏠"
   },
   {
    "de": "Ordnung (Sg.), die",
@@ -294,7 +326,8 @@ COURSE.addLesson({
     "article": "die",
     "word": "Lieblingsserie",
     "plural": "-n"
-   }
+   },
+   "emoji": "📺"
   },
   {
    "de": "klappen",
@@ -311,7 +344,8 @@ COURSE.addLesson({
   },
   {
    "de": "Schulsachen (Pl.)",
-   "ua": "шкільні речі"
+   "ua": "шкільні речі",
+   "emoji": "🎒"
   },
   {
    "de": "und so weiter",
@@ -354,7 +388,8 @@ COURSE.addLesson({
     "article": "der",
     "word": "Kopfhörer",
     "plural": "-"
-   }
+   },
+   "emoji": "🎧"
   },
   {
    "de": "schlimm",
@@ -371,7 +406,8 @@ COURSE.addLesson({
     "article": "der",
     "word": "Tipp",
     "plural": "-s"
-   }
+   },
+   "emoji": "💡"
   },
   {
    "de": "ausmachen",
@@ -392,7 +428,8 @@ COURSE.addLesson({
     "article": "das",
     "word": "Fernsehen",
     "plural": "Sg."
-   }
+   },
+   "emoji": "📺"
   },
   {
    "de": "anmachen (Computer)",
